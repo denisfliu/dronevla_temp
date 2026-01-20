@@ -1,0 +1,6 @@
+[submodule "openpi"]
+	path = openpi
+	url = https://github.com/denisfliu/openpi.git
+[submodule "act"]
+	path = act
+	url = https://github.com/denisfliu/act.git
